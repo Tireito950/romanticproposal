@@ -150,8 +150,7 @@ h1.script {
   margin: 0 auto;
   padding: 6px;
   border-radius: 50%;
-  background:linear-gradient(rgba(255, 143, 171, 0.25),
-                  rgba(255, 143, 171, 0.25)),
+  background:
   url("images/MISH.png") center/cover no-repeat;
   box-shadow: 0 0 30px var(--glow);
   animation:
